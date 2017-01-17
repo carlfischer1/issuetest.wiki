@@ -2,9 +2,9 @@ Original request
 
 > I need foo in order to bar
 
-# Background
+## Background
 
-# Goals
+## Goals
 
-# Story map
+## Story map
 
